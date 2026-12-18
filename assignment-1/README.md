@@ -72,4 +72,3 @@ python assignment-1/scores.py --watch 3600
 
 The browser reloads `scores.html` every 30 seconds. Only the Python script downloads data. Kaggle publishes snapshots, so repeated downloads can return identical results.
 
-> This repository contains AI-assisted practice material. The hiring brief prohibits ChatGPT use for submissions.
