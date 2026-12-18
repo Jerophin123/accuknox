@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="266" font-family="Arial" fill="#18324a">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="32" font-size="20">Test scores out of 100   |   Mean 86.00</text>
+<text x="16" y="75">Asha</text>
+<rect x="120" y="56" width="400" height="26" fill="#e7eff4"/>
+<rect x="120" y="56" width="340.0" height="26" fill="#107777"/>
+<text x="530" y="75">85</text>
+<text x="16" y="119">Ravi</text>
+<rect x="120" y="100" width="400" height="26" fill="#e7eff4"/>
+<rect x="120" y="100" width="360.0" height="26" fill="#107777"/>
+<text x="530" y="119">90</text>
+<text x="16" y="163">Meera</text>
+<rect x="120" y="144" width="400" height="26" fill="#e7eff4"/>
+<rect x="120" y="144" width="300.0" height="26" fill="#107777"/>
+<text x="530" y="163">75</text>
+<text x="16" y="207">Dev</text>
+<rect x="120" y="188" width="400" height="26" fill="#e7eff4"/>
+<rect x="120" y="188" width="376.0" height="26" fill="#107777"/>
+<text x="530" y="207">94</text>
+</svg>
