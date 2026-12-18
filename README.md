@@ -2,7 +2,7 @@
 
 [Assignment 1](assignment-1/README.md) covers REST API retrieval, grade analysis and CSV import. The three scripts run independently with Python 3.9 or newer and use only the standard library.
 
-See the accompanying PDF, `Jerophin_D R_AccuKnox_Assignment.pdf`, for the responses to **Assignment 2** (AI skills, chatbot architecture and vector databases) and **Assignment 3** (the JTrac project and its engineering challenges).
+See the [assignment PDF](./Jerophin_D%20R_AccuKnox_Assignment.pdf) for the responses to **Assignment 2** (AI skills, chatbot architecture and vector databases) and **Assignment 3** (the JTrac project and its engineering challenges).
 
 ## Run the three tasks
 
