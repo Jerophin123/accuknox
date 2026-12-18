@@ -3,3 +3,9 @@
 __pycache__/
 *.zip
 /*.pdf
+assignment-1/users.csv
+assignment-1/custom_scores.svg
+*.tmp
+assignment-1/lichess_users.csv
+assignment-1/scores.html
+/previous-local/

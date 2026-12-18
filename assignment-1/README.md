@@ -1,18 +1,33 @@
-# Assignment 1
+﻿# Assignment 1
 
-AI-assisted practice examples for tasks 1-3. The hiring brief prohibits ChatGPT use for submissions.
+Three independent Python 3.9+ scripts using only the standard library. AI-assisted practice material. The hiring brief prohibits ChatGPT use for submissions.
 
-Run from the repository root with Python 3.9 or newer. No extra packages are needed.
+Run from the repository root with internet access.
 
 ```sh
-python assignment-1/data_processing.py
-python assignment-1/data_processing.py --live-books
+python assignment-1/books.py
+python assignment-1/scores.py
+python assignment-1/users.py
 ```
 
-The first command serves sample JSON on localhost and writes sample.db. The second fetches five books from Open Library and uses live.db. Both display stored books, compute the mean score, write scores.svg, and import users.csv into SQLite. Repeat imports update records by book ID or email.
+Each script downloads a public Kaggle dataset through its REST API, then replaces its own SQLite snapshot in a transaction. Databases and downloaded user records stay local.
 
-Use --scores-url with a JSON array of objects containing name and score (0-100). Use --csv with a UTF-8 file containing name and email columns.
+## 1. Book retrieval
 
-The sample mean is 86.00 across four students. The CSV contains two users.
+[Goodreads books](https://www.kaggle.com/datasets/jealousleopard/goodreadsbooks) provides a ZIP containing books.csv. The script stores IDs, titles, authors and publication years in books.db and prints ten rows. For the original JSON API requirement, run `python assignment-1/books.py --open-library` to fetch five books from Open Library instead. This replaces the books snapshot.
 
-![Student test scores](scores.svg)
+## 2. Student grades
+
+[UCI Student Performance on Kaggle](https://www.kaggle.com/datasets/uciml/student-alcohol-consumption) provides student-por.csv. Only the Portuguese final grade G3 is retained. Multiplying by five converts the 0-20 scale to a percentage. The script writes scores.db and charts the number of students in each percentage range.
+
+![Student grade distribution](scores.svg)
+
+Original data by P. Cortez, [UCI Student Performance](https://doi.org/10.24432/C5TG7T), CC BY 4.0.
+
+## 3. CSV import
+
+[Chess games](https://www.kaggle.com/datasets/datasnaek/chess) provides Lichess usernames and ratings. The script groups both sides by username, writes lichess_users.csv with each player's highest rating observed in these games, then imports that CSV into users.db. The dataset has no email addresses. To import a name,email CSV instead, run `python assignment-1/users.py --csv path/to/users.csv`. This replaces the users snapshot.
+
+## Refresh
+
+Append `--watch 3600` to any command to repeat it hourly until Ctrl+C. The scripts poll for the latest published versions. Kaggle datasets are historical snapshots and may stay unchanged. Open scores.html locally after running scores.py for a chart view that reloads every 30 seconds. Running the script without --watch performs one refresh.

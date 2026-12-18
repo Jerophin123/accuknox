@@ -1,20 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="266" font-family="Arial" fill="#18324a">
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="440" font-family="Arial" fill="#17304a">
 <rect width="100%" height="100%" fill="white"/>
-<text x="20" y="32" font-size="20">Test scores out of 100   |   Mean 86.00</text>
-<text x="16" y="75">Asha</text>
-<rect x="120" y="56" width="400" height="26" fill="#e7eff4"/>
-<rect x="120" y="56" width="340.0" height="26" fill="#107777"/>
-<text x="530" y="75">85</text>
-<text x="16" y="119">Ravi</text>
-<rect x="120" y="100" width="400" height="26" fill="#e7eff4"/>
-<rect x="120" y="100" width="360.0" height="26" fill="#107777"/>
-<text x="530" y="119">90</text>
-<text x="16" y="163">Meera</text>
-<rect x="120" y="144" width="400" height="26" fill="#e7eff4"/>
-<rect x="120" y="144" width="300.0" height="26" fill="#107777"/>
-<text x="530" y="163">75</text>
-<text x="16" y="207">Dev</text>
-<rect x="120" y="188" width="400" height="26" fill="#e7eff4"/>
-<rect x="120" y="188" width="376.0" height="26" fill="#107777"/>
-<text x="530" y="207">94</text>
+<text x="24" y="34" font-size="22">Portuguese final grades (%)</text>
+<text x="24" y="64">649 students | Mean 59.53% | Students per score range</text>
+<text x="24" y="103">0 to &lt;10</text>
+<rect x="124" y="86" width="36.61691542288557" height="22" fill="#107777"/>
+<text x="170.61691542288557" y="103">16</text>
+<text x="24" y="137">10 to &lt;20</text>
+<rect x="124" y="120" width="0.0" height="22" fill="#107777"/>
+<text x="134.0" y="137">0</text>
+<text x="24" y="171">20 to &lt;30</text>
+<rect x="124" y="154" width="2.288557213930348" height="22" fill="#107777"/>
+<text x="136.28855721393035" y="171">1</text>
+<text x="24" y="205">30 to &lt;40</text>
+<rect x="124" y="188" width="29.751243781094526" height="22" fill="#107777"/>
+<text x="163.75124378109453" y="205">13</text>
+<text x="24" y="239">40 to &lt;50</text>
+<rect x="124" y="222" width="160.19900497512438" height="22" fill="#107777"/>
+<text x="294.19900497512435" y="239">70</text>
+<text x="24" y="273">50 to &lt;60</text>
+<rect x="124" y="256" width="460.0" height="22" fill="#107777"/>
+<text x="594.0" y="273">201</text>
+<text x="24" y="307">60 to &lt;70</text>
+<rect x="124" y="290" width="352.4378109452736" height="22" fill="#107777"/>
+<text x="486.4378109452736" y="307">154</text>
+<text x="24" y="341">70 to &lt;80</text>
+<rect x="124" y="324" width="256.318407960199" height="22" fill="#107777"/>
+<text x="390.318407960199" y="341">112</text>
+<text x="24" y="375">80 to &lt;90</text>
+<rect x="124" y="358" width="148.75621890547265" height="22" fill="#107777"/>
+<text x="282.7562189054727" y="375">65</text>
+<text x="24" y="409">90 to 100</text>
+<rect x="124" y="392" width="38.90547263681592" height="22" fill="#107777"/>
+<text x="172.90547263681592" y="409">17</text>
 </svg>
